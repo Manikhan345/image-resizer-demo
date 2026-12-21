@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Online Image Resizer | MyToolsBench</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <main class="app-shell">
+    <header class="hero">
+      <div class="brand">MYTOOLS<span>BENCH</span></div>
+      <div class="hero-tag">FREE ONLINE IMAGE TOOL</div>
+      <h1>Resize Images <span>Beautifully.</span></h1>
+      <p>Resize your images in seconds. Simple, fast, and private.<br>
+      Your images stay on your device.</p>
+    </header>
+
+    <section class="editor-card">
+      <div class="section-heading">
+        <div>
+          <span class="step">STEP 01</span>
+          <h2>Upload your image</h2>
+        </div>
+        <span class="private-tag">🔒 100% Private</span>
+      </div>
+
+      <div id="dropArea" class="upload-area">
+        <div class="upload-icon">↑</div>
+        <h3>Drop your image here</h3>
+        <p>or choose an image from your device</p>
+        <label for="imageFile" class="upload-button">Choose Image</label>
+        <input type="file" id="imageFile" accept="image/*">
+        <small>JPG, PNG, WEBP and other browser-supported formats</small>
+      </div>
+
+      <div id="preview" hidden>
+        <div class="preview-heading">
+          <strong>Your image</strong>
+          <button type="button" id="removeImage" class="remove-button">Remove</button>
+        </div>
+        <img id="previewImage" alt="Uploaded image preview">
+        <p id="imageInfo"></p>
+      </div>
+
+      <div class="section-heading settings-heading">
+        <div>
+          <span class="step">STEP 02</span>
+          <h2>Resize settings</h2>
+        </div>
+      </div>
+
+      <div class="settings-grid">
+        <div class="field">
+          <label for="width">Width</label>
+          <input type="number" id="width" min="1" placeholder="Width">
+        </div>
+
+        <div class="field">
+          <label for="height">Height</label>
+          <input type="number" id="height" min="1" placeholder="Height">
+        </div>
+
+        <div class="field">
+          <label for="unit">Measurement</label>
+          <select id="unit">
+            <option value="px">Pixels (px)</option>
+            <option value="in">Inches (in)</option>
+            <option value="cm">Centimeters (cm)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="format">Output format</label>
+          <select id="format">
+            <option value="image/jpeg">JPG</option>
+            <option value="image/png">PNG</option>
+            <option value="image/webp">WEBP</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="option-row">
+        <label class="check-label">
+          <input type="checkbox" id="maintainRatio" checked>
+          Maintain aspect ratio
+        </label>
+      </div>
+
+      <div class="field quality-field">
+        <div class="quality-label">
+          <label for="quality">Image quality</label>
+          <span id="qualityValue">90%</span>
+        </div>
+        <input type="range" id="quality" min="10" max="100" value="90">
+      </div>
+
+      <button id="resizeButton" class="resize-button" type="button">
+        Resize My Image <span>→</span>
+      </button>
+
+      <div id="result" hidden>
+        <h3>🎉 Your image is ready!</h3>
+        <p id="resultInfo"></p>
+        <a id="download" class="download-button" download="resized-image.jpg">
+          Download Image ↓
+        </a>
+      </div>
+    </section>
+
+    <footer>
+  Built with <a href="https://serpmason.com/" target="_blank" rel="noopener noreferrer">SERPMason</a>.
+  Explore more free <a href="https://mytoolsbench.com/resize" target="_blank" rel="noopener noreferrer">Image Resizing Tools</a>.
+</footer>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
