@@ -150,11 +150,7 @@ body {
 }
 
 #imageFile {
-  display: block;
-  width: 100%;
-  max-width: 300px;
-  margin: 12px auto;
-  font-size: 12px;
+  display: none !important;
 }
 
 .upload-button {
